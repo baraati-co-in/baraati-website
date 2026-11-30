@@ -946,6 +946,7 @@
     @media (max-width: 900px) { #planner .wrap { grid-template-columns: 1fr; gap: 36px; } }
   </style>
 <link rel="stylesheet" href="/site.css" />
+<link rel="stylesheet" href="/demo.css" />
   <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet" />
 <script>
   if ("IntersectionObserver" in window && !(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches)) {
@@ -1289,6 +1290,291 @@
           </svg>
         </div>
         <span class="punchline">One app. Everyone in.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ DEMO: HOST & GUEST JOURNEYS ══════════════ -->
+<section id="demo" class="demo-section" aria-labelledby="demo-title">
+  <div class="wrap">
+    <div class="demo-head">
+      <div class="eyebrow">See it in action</div>
+      <h2 id="demo-title">One wedding. <span class="serif" style="color:#EC4899;">Two journeys.</span></h2>
+      <p class="sub">Follow the hosts as they set up Aanya &amp; Vivaan's wedding, then follow a guest from the invite link to the dance floor. Shown with our sample wedding.</p>
+    </div>
+
+    <div class="demo-tabs" role="tablist" aria-label="Choose a journey">
+      <button type="button" role="tab" id="demo-tab-host" aria-controls="demo-panel-host demo-panel-host-2" aria-selected="true">👑 For hosts</button>
+      <button type="button" role="tab" id="demo-tab-guest" aria-controls="demo-panel-guest demo-panel-guest-2" aria-selected="false" tabindex="-1">💌 For guests</button>
+    </div>
+
+    <div class="demo-stage">
+      <div class="demo-panel" role="tabpanel" id="demo-panel-host" aria-labelledby="demo-tab-host" data-role="host">
+        <ol class="demo-steps">
+          <li><button type="button" class="demo-step" data-screen="h1" aria-current="step"><span class="n">1</span><span><strong>Create your wedding</strong><span class="d">Names, dates and every ceremony, day by day. It takes about two minutes.</span></span><span class="bar"></span></button></li>
+          <li><button type="button" class="demo-step" data-screen="h2"><span class="n">2</span><span><strong>Share one link</strong><span class="d">Send it on WhatsApp. Guests open it in any browser, with no app to install.</span></span><span class="bar"></span></button></li>
+          <li><button type="button" class="demo-step" data-screen="h3" data-dur="7600"><span class="n">3</span><span><strong>Make it yours with 6 themes</strong><span class="d">Fonts, colours and cards change for every guest at once.</span></span><span class="bar"></span></button></li>
+          <li><button type="button" class="demo-step" data-screen="h4"><span class="n">4</span><span><strong>Watch the guest list fill up</strong><span class="d">Your dashboard counts members, travel and IDs, and tells you who just joined.</span></span><span class="bar"></span></button></li>
+        </ol>
+      </div>
+
+      <div class="demo-phone-col">
+        <div class="demo-phone" aria-hidden="true">
+          <div class="demo-screen">
+
+            <!-- H1 · Create wedding -->
+            <div class="scr on" data-id="h1"><div class="app">
+              <div class="sb">9:41 <svg width="66" height="12" viewBox="0 0 66 12"><rect x="0" y="7" width="3" height="5" rx="1" fill="#1E0A0F"/><rect x="5" y="5" width="3" height="7" rx="1" fill="#1E0A0F"/><rect x="10" y="3" width="3" height="9" rx="1" fill="#1E0A0F"/><rect x="15" y="0" width="3" height="12" rx="1" fill="#1E0A0F"/><rect x="38" y="1" width="24" height="11" rx="3" fill="none" stroke="#1E0A0F" stroke-width="1.3"/><rect x="40" y="3" width="18" height="7" rx="1.5" fill="#1E0A0F"/><rect x="63" y="4" width="2" height="5" rx="1" fill="#1E0A0F"/></svg></div>
+              <div class="top"><span class="bk"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1E0A0F" stroke-width="2.4" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg></span><span class="tt">CREATE</span></div>
+              <div class="pad">
+                <div class="eb in" style="--at:.1s">Step 3 of 3</div>
+                <div class="h in" style="--at:.15s">Wedding Days</div>
+                <div class="s in" style="--at:.2s">Add 1–4 days and name each ceremony</div>
+                <div class="card cw-day in" style="--at:.35s"><div class="cw-dl">DAY 1</div><div class="cw-date">Fri, 12 Feb 2027</div><div class="cw-chips"><span class="pop" style="--at:.8s">🌿 Mehendi</span></div></div>
+                <div class="card cw-day in" style="--at:.55s"><div class="cw-dl">DAY 2</div><div class="cw-date">Sat, 13 Feb 2027</div><div class="cw-chips"><span class="pop" style="--at:1.1s">🌼 Haldi</span><span class="pop" style="--at:1.35s">💃 Sangeet</span></div></div>
+                <div class="card cw-day in" style="--at:.75s"><div class="cw-dl">DAY 3</div><div class="cw-date">Sun, 14 Feb 2027</div><div class="cw-chips"><span class="pop" style="--at:1.6s">🔥 Wedding</span></div></div>
+              </div>
+              <div class="btn1 cw-go in" style="--at:1.9s">Create Wedding ✦</div>
+              <div class="tap" style="left:180px;top:744px;--at:2.6s"></div>
+              <div class="cw-busy"><div class="ring"></div><b>Creating your wedding</b><span>This takes a few seconds. Please keep the app open.</span></div>
+            </div></div>
+
+            <!-- H2 · Invites + WhatsApp -->
+            <div class="scr" data-id="h2"><div class="app">
+              <div class="sb">9:41 <svg width="66" height="12" viewBox="0 0 66 12"><rect x="0" y="7" width="3" height="5" rx="1" fill="#1E0A0F"/><rect x="5" y="5" width="3" height="7" rx="1" fill="#1E0A0F"/><rect x="10" y="3" width="3" height="9" rx="1" fill="#1E0A0F"/><rect x="15" y="0" width="3" height="12" rx="1" fill="#1E0A0F"/><rect x="38" y="1" width="24" height="11" rx="3" fill="none" stroke="#1E0A0F" stroke-width="1.3"/><rect x="40" y="3" width="18" height="7" rx="1.5" fill="#1E0A0F"/><rect x="63" y="4" width="2" height="5" rx="1" fill="#1E0A0F"/></svg></div>
+              <div class="top"><span class="bk"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1E0A0F" stroke-width="2.4" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg></span><span class="tt">INVITES</span></div>
+              <div class="pad">
+                <div class="h in" style="--at:.1s">Invite your guests</div>
+                <div class="s in" style="--at:.15s">Share this link (or the code) with everyone you're inviting.</div>
+                <div class="card iv-card in" style="--at:.3s">
+                  <div class="eb">Invite link</div>
+                  <div class="iv-link">baraati.co.in/join/<br>aanya-vivaan-4k246enh</div>
+                  <div class="iv-wa"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2z"/></svg>Share on WhatsApp</div>
+                  <div class="iv-more">More ways to share</div>
+                </div>
+                <div class="iv-places in" style="--at:.5s">Guests RSVP from any browser. No install needed.</div>
+              </div>
+              <div class="tap" style="left:180px;top:366px;--at:1.3s"></div>
+              <div class="wa">
+                <div class="wa-top"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg><span class="g">🏡</span><span><b>Sharma Parivaar</b><span>48 members</span></span></div>
+                <div class="wa-msg">
+                  <div class="wa-prev"><img src="/demo/hero.webp" alt="" loading="lazy" width="720" height="536"><div><strong>Aanya &amp; Vivaan · 12–14 Feb 2027</strong>baraati.co.in</div></div>
+                  <p>You're invited to Aanya &amp; Vivaan's wedding! 💍<br><br>Tap to RSVP on Baraati: <a>baraati.co.in/join/aanya-vivaan-4k246enh</a></p>
+                  <small>10:42 <i>✓✓</i></small>
+                </div>
+              </div>
+            </div></div>
+
+            <!-- H3 · Themes (JS cycles data-t) -->
+            <div class="scr" data-id="h3"><div class="app th" data-t="gulabi">
+              <div class="th-hero"><img src="/demo/hero.webp" alt="" loading="lazy" width="720" height="536"></div>
+              <div class="sb">9:41 <svg width="66" height="12" viewBox="0 0 66 12"><rect x="0" y="7" width="3" height="5" rx="1" fill="#fff"/><rect x="5" y="5" width="3" height="7" rx="1" fill="#fff"/><rect x="10" y="3" width="3" height="9" rx="1" fill="#fff"/><rect x="15" y="0" width="3" height="12" rx="1" fill="#fff"/><rect x="38" y="1" width="24" height="11" rx="3" fill="none" stroke="#fff" stroke-width="1.3"/><rect x="40" y="3" width="18" height="7" rx="1.5" fill="#fff"/><rect x="63" y="4" width="2" height="5" rx="1" fill="#fff"/></svg></div>
+              <div class="th-copy"><div class="k">THE WEDDING OF</div><div class="names">Aanya <i>&amp;</i> Vivaan</div><div class="date">12 FEBRUARY 2027</div></div>
+              <div class="th-cd">
+                <div class="c"><div>72</div><span>DAYS</span></div>
+                <div class="c"><div>09</div><span>HOURS</span></div>
+                <div class="c"><div>41</div><span>MINUTES</span></div>
+                <div class="c"><div>26</div><span>SECONDS</span></div>
+              </div>
+              <div class="th-sw"><i class="on" style="background:#C8415A"></i><i style="background:#6B8CFF"></i><i style="background:#E8820A"></i><i style="background:#1A7A4A"></i><i style="background:#E070A0"></i><i style="background:#141210"></i></div>
+              <div class="th-name">🌹 Gulabi Raat</div>
+            </div></div>
+
+            <!-- H4 · Admin overview -->
+            <div class="scr" data-id="h4"><div class="app">
+              <div class="sb">9:41 <svg width="66" height="12" viewBox="0 0 66 12"><rect x="0" y="7" width="3" height="5" rx="1" fill="#1E0A0F"/><rect x="5" y="5" width="3" height="7" rx="1" fill="#1E0A0F"/><rect x="10" y="3" width="3" height="9" rx="1" fill="#1E0A0F"/><rect x="15" y="0" width="3" height="12" rx="1" fill="#1E0A0F"/><rect x="38" y="1" width="24" height="11" rx="3" fill="none" stroke="#1E0A0F" stroke-width="1.3"/><rect x="40" y="3" width="18" height="7" rx="1.5" fill="#1E0A0F"/><rect x="63" y="4" width="2" height="5" rx="1" fill="#1E0A0F"/></svg></div>
+              <div class="top"><span class="tt" style="margin-right:0;text-align:left">OVERVIEW</span><span class="pill">ADMIN</span></div>
+              <div class="pad">
+                <div class="h in" style="--at:.1s">Aanya &amp; Vivaan</div>
+                <div class="s in" style="--at:.15s">Gulab Bagh Courtyard, Udaipur · 72 days to go</div>
+                <div class="ov-stats">
+                  <div class="card in" style="--at:.3s"><b data-count="24">24</b><span>Members</span></div>
+                  <div class="card in" style="--at:.4s"><b data-count="18">18</b><span>Travel Info</span></div>
+                  <div class="card in" style="--at:.5s"><b data-count="15">15</b><span>Govt ID</span></div>
+                </div>
+                <div class="eb" style="margin-top:22px">Latest guests</div>
+                <div class="card ov-list" style="margin-top:10px">
+                  <div class="row in" style="--at:.7s"><img class="av" src="/demo/av-diya.webp" alt="" loading="lazy" width="112" height="112"><div><div class="nm">Diya Nair</div><div class="mt">Bride's side · joined from the link</div></div><span class="ov-tag">Attending</span></div>
+                  <div class="row in" style="--at:.85s"><img class="av" src="/demo/av-kabir.webp" alt="" loading="lazy" width="112" height="112"><div><div class="nm">Kabir Singh</div><div class="mt">Groom's side · in the app</div></div><span class="ov-tag m">Maybe</span></div>
+                  <div class="row in" style="--at:1s"><img class="av" src="/demo/av-meera.webp" alt="" loading="lazy" width="112" height="112"><div><div class="nm">Meera Iyer</div><div class="mt">Bride's side · joined from the link</div></div><span class="ov-tag">Attending</span></div>
+                  <div class="row in" style="--at:1.15s"><img class="av" src="/demo/av-ishaan.webp" alt="" loading="lazy" width="112" height="112"><div><div class="nm">Ishaan Verma</div><div class="mt">Groom's side · in the app</div></div><span class="ov-tag">Attending</span></div>
+                </div>
+              </div>
+              <div class="push" style="--at:1.9s"><img src="/logo-icon.png" alt="" width="34" height="34" loading="lazy"><div style="flex:1"><b>🎉 5 new guests <i>now</i></b><span>Diya, Kabir and 3 more joined</span></div></div>
+            </div></div>
+
+            <!-- H5 · RSVPs (real capture) -->
+            <div class="scr scr-img" data-id="h5"><img src="/demo/screen-rsvps.webp" alt="" loading="lazy" width="600" height="1340"></div>
+
+            <!-- H6 · Travel roster -->
+            <div class="scr" data-id="h6"><div class="app">
+              <div class="sb">9:41 <svg width="66" height="12" viewBox="0 0 66 12"><rect x="0" y="7" width="3" height="5" rx="1" fill="#1E0A0F"/><rect x="5" y="5" width="3" height="7" rx="1" fill="#1E0A0F"/><rect x="10" y="3" width="3" height="9" rx="1" fill="#1E0A0F"/><rect x="15" y="0" width="3" height="12" rx="1" fill="#1E0A0F"/><rect x="38" y="1" width="24" height="11" rx="3" fill="none" stroke="#1E0A0F" stroke-width="1.3"/><rect x="40" y="3" width="18" height="7" rx="1.5" fill="#1E0A0F"/><rect x="63" y="4" width="2" height="5" rx="1" fill="#1E0A0F"/></svg></div>
+              <div class="top"><span class="bk"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1E0A0F" stroke-width="2.4" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg></span><span class="tt">TRAVEL</span></div>
+              <div class="pad">
+                <div class="tv-sum in" style="--at:.1s"><div><b>18</b>arriving</div><div><b>11</b>by flight</div><div><b>2</b>not filled</div></div>
+                <div class="card tv-row in" style="--at:.35s"><div class="top2"><img class="av" src="/demo/av-aarav.webp" alt="" loading="lazy" width="112" height="112"><div class="nm">Aarav Mehta</div><span class="from">FROM MUMBAI</span></div><div class="tv-legs"><div><small>ARRIVAL</small>✈ 12 Feb · 10:40<br>6E 2134</div><div><small>DEPARTURE</small>15 Feb · 18:15</div></div></div>
+                <div class="card tv-row in" style="--at:.55s"><div class="top2"><img class="av" src="/demo/av-saanvi.webp" alt="" loading="lazy" width="112" height="112"><div class="nm">Saanvi Rao</div><span class="from">FROM BENGALURU</span></div><div class="tv-legs"><div><small>ARRIVAL</small>✈ 12 Feb · 13:05<br>AI 2802</div><div><small>DEPARTURE</small>14 Feb · 22:30</div></div></div>
+                <div class="card tv-row in" style="--at:.75s"><div class="top2"><img class="av" src="/demo/av-ananya.webp" alt="" loading="lazy" width="112" height="112"><div class="nm">Ananya Bose</div><span class="from">FROM JAIPUR</span></div><div class="tv-legs"><div><small>ARRIVAL</small>🚗 11 Feb · 19:00<br>By road</div><div><small>DEPARTURE</small>15 Feb · 09:00</div></div></div>
+                <div class="card tv-row in" style="--at:.95s"><div class="tv-miss"><img class="av" src="/demo/av-rohan.webp" alt="" loading="lazy" width="112" height="112"><div><div class="nm">Rohan Desai</div><div class="mt">Travel info not filled yet</div></div><span class="waBtn">Remind</span></div></div>
+              </div>
+              <div class="tv-csv in" style="--at:1.2s">Export as CSV</div>
+              <div class="tap" style="left:300px;top:556px;--at:2.3s"></div>
+            </div></div>
+
+            <!-- H7 · Govt IDs -->
+            <div class="scr" data-id="h7"><div class="app">
+              <div class="sb">9:41 <svg width="66" height="12" viewBox="0 0 66 12"><rect x="0" y="7" width="3" height="5" rx="1" fill="#1E0A0F"/><rect x="5" y="5" width="3" height="7" rx="1" fill="#1E0A0F"/><rect x="10" y="3" width="3" height="9" rx="1" fill="#1E0A0F"/><rect x="15" y="0" width="3" height="12" rx="1" fill="#1E0A0F"/><rect x="38" y="1" width="24" height="11" rx="3" fill="none" stroke="#1E0A0F" stroke-width="1.3"/><rect x="40" y="3" width="18" height="7" rx="1.5" fill="#1E0A0F"/><rect x="63" y="4" width="2" height="5" rx="1" fill="#1E0A0F"/></svg></div>
+              <div class="top"><span class="bk"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1E0A0F" stroke-width="2.4" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg></span><span class="tt">GOVT IDs</span></div>
+              <div class="pad">
+                <div class="card id-sum in" style="--at:.1s"><div class="l"><b>15 of 20 guests</b><span>uploaded</span></div><div class="id-bar"><i></i></div></div>
+                <div class="card" style="margin-top:12px">
+                  <div class="row id-row in" style="--at:.4s"><img class="av" src="/demo/av-aarav.webp" alt="" loading="lazy" width="112" height="112"><div><div class="nm">Aarav Mehta</div><div class="mt">Aadhaar</div></div><span class="tags"><span>Front ✓</span><span>Back ✓</span></span></div>
+                  <div class="row id-row in" style="--at:.55s"><img class="av" src="/demo/av-diya.webp" alt="" loading="lazy" width="112" height="112"><div><div class="nm">Diya Nair</div><div class="mt">Passport</div></div><span class="tags"><span>Front ✓</span><span>Back ✓</span></span></div>
+                  <div class="row id-row in" style="--at:.7s"><img class="av" src="/demo/av-meera.webp" alt="" loading="lazy" width="112" height="112"><div><div class="nm">Meera Iyer</div><div class="mt">Driving licence</div></div><span class="tags"><span>Front ✓</span><span>Back ✓</span></span></div>
+                  <div class="row id-row in" style="--at:.85s"><img class="av" src="/demo/av-kabir.webp" alt="" loading="lazy" width="112" height="112"><div><div class="nm">Kabir Singh</div><div class="mt">Not uploaded yet</div></div><span class="tags"><span class="p">Pending</span></span></div>
+                </div>
+                <div class="id-lock in" style="--at:1.1s"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F3D9A8" stroke-width="2" stroke-linecap="round"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><span>AES-256 encrypted. Every view is logged, and IDs are deleted 3 days after the wedding.</span></div>
+                <div class="btn1 id-pdf in" style="--at:1.3s">Download one PDF for the hotel</div>
+              </div>
+              <div class="tap" style="left:180px;top:690px;--at:2.4s"></div>
+            </div></div>
+
+            <!-- H8 · Rooms -->
+            <div class="scr" data-id="h8"><div class="app">
+              <div class="sb">9:41 <svg width="66" height="12" viewBox="0 0 66 12"><rect x="0" y="7" width="3" height="5" rx="1" fill="#1E0A0F"/><rect x="5" y="5" width="3" height="7" rx="1" fill="#1E0A0F"/><rect x="10" y="3" width="3" height="9" rx="1" fill="#1E0A0F"/><rect x="15" y="0" width="3" height="12" rx="1" fill="#1E0A0F"/><rect x="38" y="1" width="24" height="11" rx="3" fill="none" stroke="#1E0A0F" stroke-width="1.3"/><rect x="40" y="3" width="18" height="7" rx="1.5" fill="#1E0A0F"/><rect x="63" y="4" width="2" height="5" rx="1" fill="#1E0A0F"/></svg></div>
+              <div class="top"><span class="bk"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1E0A0F" stroke-width="2.4" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg></span><span class="tt">ROOMS</span></div>
+              <div class="pad">
+                <div class="h in" style="--at:.1s">Room allocation</div>
+                <div class="s in" style="--at:.15s">Type a room and the guest is told straight away.</div>
+                <div class="card" style="margin-top:16px">
+                  <div class="rm-row in" style="--at:.3s"><img class="av" src="/demo/av-aarav.webp" alt="" loading="lazy" width="112" height="112"><div><div class="nm">Aarav Mehta</div><div class="mt">+ 2 family</div></div><span class="rm-in act"><span class="type" style="--at:1s;--st:3;--td:.6s">204</span></span></div>
+                  <div class="rm-row in" style="--at:.4s"><img class="av" src="/demo/av-diya.webp" alt="" loading="lazy" width="112" height="112"><div><div class="nm">Diya Nair</div><div class="mt">Bride's side</div></div><span class="rm-in">205</span></div>
+                  <div class="rm-row in" style="--at:.5s"><img class="av" src="/demo/av-saanvi.webp" alt="" loading="lazy" width="112" height="112"><div><div class="nm">Saanvi Rao</div><div class="mt">Bride's side</div></div><span class="rm-in">205</span></div>
+                  <div class="rm-row in" style="--at:.6s"><img class="av" src="/demo/av-kabir.webp" alt="" loading="lazy" width="112" height="112"><div><div class="nm">Kabir Singh</div><div class="mt">Groom's side</div></div><span class="rm-in">311</span></div>
+                  <div class="rm-row in" style="--at:.7s"><img class="av" src="/demo/av-ishaan.webp" alt="" loading="lazy" width="112" height="112"><div><div class="nm">Ishaan Verma</div><div class="mt">Groom's side</div></div><span class="rm-in e">Room no.</span></div>
+                </div>
+              </div>
+              <div class="rm-toast">🔑 Aarav gets a notification: room 204</div>
+            </div></div>
+
+            <!-- G1 · Invite in the browser (real capture) -->
+            <div class="scr scr-img" data-id="g1"><img src="/demo/screen-web-rsvp.webp" alt="" loading="lazy" width="600" height="1340"><span class="slide" style="left:20.8%;top:79.6%;--at:1.4s"></span></div>
+
+            <!-- G2 · Invitation in the app (real capture) -->
+            <div class="scr scr-img" data-id="g2"><img src="/demo/screen-invite.webp" alt="" loading="lazy" width="600" height="1340"></div>
+
+            <!-- G3 · Travel form -->
+            <div class="scr" data-id="g3"><div class="app">
+              <div class="sb">9:41 <svg width="66" height="12" viewBox="0 0 66 12"><rect x="0" y="7" width="3" height="5" rx="1" fill="#1E0A0F"/><rect x="5" y="5" width="3" height="7" rx="1" fill="#1E0A0F"/><rect x="10" y="3" width="3" height="9" rx="1" fill="#1E0A0F"/><rect x="15" y="0" width="3" height="12" rx="1" fill="#1E0A0F"/><rect x="38" y="1" width="24" height="11" rx="3" fill="none" stroke="#1E0A0F" stroke-width="1.3"/><rect x="40" y="3" width="18" height="7" rx="1.5" fill="#1E0A0F"/><rect x="63" y="4" width="2" height="5" rx="1" fill="#1E0A0F"/></svg></div>
+              <div class="top"><span class="bk"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1E0A0F" stroke-width="2.4" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg></span><span class="tt">TRAVEL</span></div>
+              <div class="pad">
+                <div class="h in" style="--at:.1s">How are you travelling?</div>
+                <div class="s in" style="--at:.15s">Your hosts use this to plan pickups.</div>
+                <div class="tf-modes in" style="--at:.3s"><span class="on">✈ Flight</span><span>🚆 Train</span><span>🚗 Car</span><span>🚌 Bus</span></div>
+                <div class="tf-f in" style="--at:.45s"><label>Coming from</label><div class="v">Mumbai</div></div>
+                <div class="tf-2">
+                  <div class="tf-f in" style="--at:.6s"><label>Arrival date</label><div class="v">12 Feb 2027</div></div>
+                  <div class="tf-f in" style="--at:.7s"><label>Arrival time</label><div class="v">10:40</div></div>
+                </div>
+                <div class="tf-f in" style="--at:.8s"><label>Flight number</label><div class="v act"><span class="type" style="--at:1.2s;--st:7;--td:.9s">6E 2134</span></div></div>
+                <div class="tf-f in" style="--at:.9s"><label>Leaving on</label><div class="v">15 Feb 2027</div></div>
+              </div>
+              <div class="btn1 tf-save in" style="--at:1s">Save travel details</div>
+              <div class="btn1 tf-done">Saved ✓</div>
+              <div class="tap" style="left:180px;top:744px;--at:2.6s"></div>
+            </div></div>
+
+            <!-- G4 · Govt ID upload -->
+            <div class="scr" data-id="g4"><div class="app">
+              <div class="sb">9:41 <svg width="66" height="12" viewBox="0 0 66 12"><rect x="0" y="7" width="3" height="5" rx="1" fill="#1E0A0F"/><rect x="5" y="5" width="3" height="7" rx="1" fill="#1E0A0F"/><rect x="10" y="3" width="3" height="9" rx="1" fill="#1E0A0F"/><rect x="15" y="0" width="3" height="12" rx="1" fill="#1E0A0F"/><rect x="38" y="1" width="24" height="11" rx="3" fill="none" stroke="#1E0A0F" stroke-width="1.3"/><rect x="40" y="3" width="18" height="7" rx="1.5" fill="#1E0A0F"/><rect x="63" y="4" width="2" height="5" rx="1" fill="#1E0A0F"/></svg></div>
+              <div class="top"><span class="bk"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1E0A0F" stroke-width="2.4" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg></span><span class="tt">GOVT ID</span></div>
+              <div class="pad">
+                <div class="h in" style="--at:.1s">Your ID for the hotel</div>
+                <div class="s in" style="--at:.15s">The venue needs it for check-in.</div>
+                <div class="gi-seg in" style="--at:.3s"><span class="on">Aadhaar</span><span>Passport</span><span>Licence</span></div>
+                <div class="gi-tiles in" style="--at:.45s">
+                  <div class="gi-tile f">Front<div class="doc"><i></i><i></i><i></i></div><span class="chk">✓</span></div>
+                  <div class="gi-tile b">Back<div class="doc"><i></i><i></i><i></i></div><span class="chk">✓</span></div>
+                </div>
+                <div class="card gi-prog in" style="--at:1.6s"><div class="l"><span>Encrypting and uploading</span><b class="ok">Done</b></div><div class="bar"><i></i></div></div>
+                <div class="gi-lock in" style="--at:2s"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8A5C62" stroke-width="2" stroke-linecap="round" style="flex:none"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><span>Only you and the wedding's hosts can open it. Other guests never see it, and it is deleted 3 days after the wedding.</span></div>
+              </div>
+            </div></div>
+
+            <!-- G5 · Room number -->
+            <div class="scr" data-id="g5"><div class="app">
+              <div class="sb">9:41 <svg width="66" height="12" viewBox="0 0 66 12"><rect x="0" y="7" width="3" height="5" rx="1" fill="#1E0A0F"/><rect x="5" y="5" width="3" height="7" rx="1" fill="#1E0A0F"/><rect x="10" y="3" width="3" height="9" rx="1" fill="#1E0A0F"/><rect x="15" y="0" width="3" height="12" rx="1" fill="#1E0A0F"/><rect x="38" y="1" width="24" height="11" rx="3" fill="none" stroke="#1E0A0F" stroke-width="1.3"/><rect x="40" y="3" width="18" height="7" rx="1.5" fill="#1E0A0F"/><rect x="63" y="4" width="2" height="5" rx="1" fill="#1E0A0F"/></svg></div>
+              <div class="top"><span class="tt" style="margin-right:0">PROFILE</span></div>
+              <div class="pad">
+                <div class="row in" style="--at:.1s;padding:4px 0"><img class="av" src="/demo/av-aarav.webp" alt="" loading="lazy" width="112" height="112" style="width:52px;height:52px"><div><div class="nm" style="font-size:18px">Aarav Mehta</div><div class="mt">Bride's side · Attending</div></div></div>
+                <div class="gr-card in" style="--at:2s"><div class="eb">Your room</div><div class="num">204</div><div class="wh">Gulab Bagh Courtyard, Udaipur</div></div>
+                <div class="eb in" style="margin-top:20px;--at:2.6s">Your family</div>
+                <div class="card gr-fam in" style="--at:2.7s">
+                  <div class="row"><span class="av" style="display:grid;place-items:center;font-size:18px">👵</span><div><div class="nm">Kamla Mehta</div><div class="mt">Added by you</div></div><span class="r">204</span></div>
+                  <div class="row"><span class="av" style="display:grid;place-items:center;font-size:18px">🧒</span><div><div class="nm">Vihaan Mehta</div><div class="mt">Added by you</div></div><span class="r">204</span></div>
+                </div>
+              </div>
+              <div class="push" style="--at:.7s"><img src="/logo-icon.png" alt="" width="34" height="34" loading="lazy"><div style="flex:1"><b>🔑 Your room is assigned <i>now</i></b><span>You're in room 204. Tap to see your details.</span></div></div>
+            </div></div>
+
+            <!-- G6 · Events (real capture) -->
+            <div class="scr scr-img" data-id="g6"><img src="/demo/screen-events.webp" alt="" loading="lazy" width="600" height="1340"></div>
+
+            <!-- G7 · Know the couple (real capture) -->
+            <div class="scr scr-img" data-id="g7"><img src="/demo/screen-couple.webp" alt="" loading="lazy" width="600" height="1340"></div>
+
+            <!-- G8 · Feed (real capture) then Behind the scenes -->
+            <div class="scr scr-img" data-id="g8"><img src="/demo/screen-feed.webp" alt="" loading="lazy" width="600" height="1340">
+              <div class="app bts-wrap" style="position:absolute;inset:0;background:transparent"><div class="bts">
+                <div class="sb">9:41 <svg width="66" height="12" viewBox="0 0 66 12"><rect x="0" y="7" width="3" height="5" rx="1" fill="#1E0A0F"/><rect x="5" y="5" width="3" height="7" rx="1" fill="#1E0A0F"/><rect x="10" y="3" width="3" height="9" rx="1" fill="#1E0A0F"/><rect x="15" y="0" width="3" height="12" rx="1" fill="#1E0A0F"/><rect x="38" y="1" width="24" height="11" rx="3" fill="none" stroke="#1E0A0F" stroke-width="1.3"/><rect x="40" y="3" width="18" height="7" rx="1.5" fill="#1E0A0F"/><rect x="63" y="4" width="2" height="5" rx="1" fill="#1E0A0F"/></svg></div>
+                <div class="bts-tabs"><span>FEED</span><span class="on">🎬 BEHIND THE SCENES</span></div>
+                <div class="bts-note">For the inner circle: the getting-ready, the planning and the chaos backstage.</div>
+                <div class="bts-grid">
+                  <figure><img src="/demo/bts-01.webp" alt="" loading="lazy" width="360" height="360"><figcaption>Getting ready</figcaption></figure>
+                  <figure><img src="/demo/bts-02.webp" alt="" loading="lazy" width="360" height="360"><figcaption>Planner's desk</figcaption></figure>
+                  <figure><img src="/demo/bts-03.webp" alt="" loading="lazy" width="360" height="360"><figcaption>Lights going up</figcaption></figure>
+                  <figure><img src="/demo/bts-04.webp" alt="" loading="lazy" width="360" height="360"><figcaption>The kitchen at 6 am</figcaption></figure>
+                </div>
+                <div class="bts-react"><span>❤️ 12</span><span>🔥 7</span><span>😂 4</span><span>😮 2</span><span>👏 9</span></div>
+              </div></div>
+            </div>
+
+          </div>
+        </div>
+        <button type="button" class="demo-play" aria-pressed="false" hidden>
+          <svg class="i-pause" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
+          <svg class="i-play" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" hidden><path d="M7 5l12 7-12 7z"/></svg>
+          <span>Pause tour</span>
+        </button>
+        <p class="demo-note">Sample wedding. Every guest and photo here is made up.</p>
+      </div>
+
+      <div class="demo-panel demo-steps-b" role="tabpanel" id="demo-panel-host-2" aria-labelledby="demo-tab-host" data-role="host">
+        <ol class="demo-steps" start="5">
+          <li><button type="button" class="demo-step" data-screen="h5"><span class="n">5</span><span><strong>RSVPs at a glance</strong><span class="d">Attending, can't make it, maybe and no reply, with every guest's answer.</span></span><span class="bar"></span></button></li>
+          <li><button type="button" class="demo-step" data-screen="h6"><span class="n">6</span><span><strong>Every arrival in one roster</strong><span class="d">Flights, trains and drives in one list. Export a CSV for the pickup team, nudge anyone missing.</span></span><span class="bar"></span></button></li>
+          <li><button type="button" class="demo-step" data-screen="h7"><span class="n">7</span><span><strong>Government IDs, encrypted</strong><span class="d">See who has uploaded, and hand the hotel one PDF instead of 40 WhatsApp photos.</span></span><span class="bar"></span></button></li>
+          <li><button type="button" class="demo-step" data-screen="h8"><span class="n">8</span><span><strong>Allocate rooms</strong><span class="d">Type a room number and the guest gets it on their phone.</span></span><span class="bar"></span></button></li>
+        </ol>
+      </div>
+
+      <div class="demo-panel" role="tabpanel" id="demo-panel-guest" aria-labelledby="demo-tab-guest" data-role="guest">
+        <ol class="demo-steps">
+          <li><button type="button" class="demo-step" data-screen="g1"><span class="n">1</span><span><strong>Tap the link, RSVP in the browser</strong><span class="d">The invitation opens in any browser. Slide to say yes, no app needed.</span></span><span class="bar"></span></button></li>
+          <li><button type="button" class="demo-step" data-screen="g2"><span class="n">2</span><span><strong>Or open it in the app</strong><span class="d">The same link opens the full invitation in the Baraati app.</span></span><span class="bar"></span></button></li>
+          <li><button type="button" class="demo-step" data-screen="g3"><span class="n">3</span><span><strong>Add your travel details</strong><span class="d">Flight, train or road, so the hosts can plan your pickup.</span></span><span class="bar"></span></button></li>
+          <li><button type="button" class="demo-step" data-screen="g4"><span class="n">4</span><span><strong>Upload your ID, safely</strong><span class="d">Encrypted, seen only by you and the hosts, deleted after the wedding.</span></span><span class="bar"></span></button></li>
+        </ol>
+      </div>
+
+      <div class="demo-panel demo-steps-b" role="tabpanel" id="demo-panel-guest-2" aria-labelledby="demo-tab-guest" data-role="guest">
+        <ol class="demo-steps" start="5">
+          <li><button type="button" class="demo-step" data-screen="g5"><span class="n">5</span><span><strong>Get your room number</strong><span class="d">A notification the moment the hosts assign it, for you and your family.</span></span><span class="bar"></span></button></li>
+          <li><button type="button" class="demo-step" data-screen="g6"><span class="n">6</span><span><strong>Every event, day by day</strong><span class="d">Times, venues, maps and dress codes for each ceremony.</span></span><span class="bar"></span></button></li>
+          <li><button type="button" class="demo-step" data-screen="g7"><span class="n">7</span><span><strong>Know the couple</strong><span class="d">Their story, in their words and photos.</span></span><span class="bar"></span></button></li>
+          <li><button type="button" class="demo-step" data-screen="g8"><span class="n">8</span><span><strong>The feed and behind the scenes</strong><span class="d">Everyone's photos in one place, plus a backstage channel for the inner circle.</span></span><span class="bar"></span></button></li>
+        </ol>
       </div>
     </div>
   </div>
@@ -1646,5 +1932,6 @@
 <script src="https://assets.calendly.com/assets/external/widget.js" async></script>
 <script src="/store-links.js" defer></script>
 <script src="/nav.js" defer></script>
+<script src="/demo.js" defer></script>
 </body>
 </html>
