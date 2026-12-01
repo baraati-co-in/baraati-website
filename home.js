@@ -6,7 +6,6 @@
   var calm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   var finePointer = window.matchMedia && matchMedia('(hover: hover) and (pointer: fine)').matches;
   if (calm) return;
-  root.classList.add('motion');
 
   var raf = window.requestAnimationFrame.bind(window);
   var lerp = function (a, b, t) { return a + (b - a) * t; };
@@ -33,11 +32,20 @@
     el.setAttribute('data-reveal', '');
   });
 
+  /* Anything already on screen at load stays put: hiding it and fading it back
+     in made the hero the page's last paint (phone LCP 3.4 s, render delay 2.2 s).
+     Mark those .in before .motion exists, so they never go invisible. */
+  var vh = window.innerHeight || document.documentElement.clientHeight;
+  [].forEach.call(document.querySelectorAll('[data-reveal]'), function (el) {
+    if (el.getBoundingClientRect().top < vh) el.classList.add('in', 'no-anim');
+  });
+  root.classList.add('motion');
+
   /* ── Reveal on scroll ─────────────────────────────────────────────── */
   var io = new IntersectionObserver(function (es) {
     es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
   }, { threshold: 0.18, rootMargin: '0px 0px -6% 0px' });
-  [].forEach.call(document.querySelectorAll('[data-reveal]'), function (el) { io.observe(el); });
+  [].forEach.call(document.querySelectorAll('[data-reveal]:not(.in)'), function (el) { io.observe(el); });
 
   /* ── Statement: words light up as the paragraph scrolls through ────── */
   var big = document.querySelector('[data-words]');

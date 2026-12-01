@@ -96,6 +96,7 @@ footer ul a:hover { color: var(--ivory); }
 /* ── Reveal (only with .motion) ── */
 .motion [data-reveal] { opacity: 0; transform: translateY(28px); transition: opacity .9s var(--ease), transform .9s var(--ease); transition-delay: var(--d, 0s); }
 .motion [data-reveal].in { opacity: 1; transform: none; }
+.motion .no-anim, .motion .no-anim .wd > span { transition: none; }
 .split .wd { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: .08em; margin-bottom: -.08em; }
 .split .wd > span { display: inline-block; }
 .motion .split .wd > span { transform: translateY(105%); transition: transform 1s var(--ease); transition-delay: calc(var(--i) * 45ms + var(--d, 0s)); }
