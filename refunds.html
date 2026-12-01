@@ -1,282 +1,188 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Refund, Cancellation & Shipping Policy — Baraati</title>
-  <meta name="description" content="Refund, cancellation and delivery policy for Baraati wedding plans — including the 3-day cooling-off window and how plans are delivered." />
-  <link rel="canonical" href="https://baraati.co.in/refunds" />
-  <meta property="og:title" content="Refund, Cancellation & Shipping Policy — Baraati" />
-  <meta property="og:description" content="Refund, cancellation and delivery policy for Baraati wedding plans." />
-  <meta property="og:image" content="https://baraati.co.in/og.png" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta property="og:url" content="https://baraati.co.in/refunds" />
-  <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Baraati" />
-  <meta property="og:locale" content="en_IN" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:image" content="https://baraati.co.in/og.png" />
-  <link rel="icon" type="image/png" href="logo.png" />
-  <link rel="apple-touch-icon" href="logo.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,700&family=Cinzel:wght@400;500&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
-
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    :root {
-      --primary: #7d544f;
-      --dark:    #3a1f1c;
-      --bg:      #fcf9f8;
-      --muted:   rgba(58,31,28,0.55);
-      --border:  rgba(125,84,79,0.12);
-    }
-
-    body {
-      font-family: 'Lato', sans-serif;
-      background: var(--bg); color: var(--dark); line-height: 1.8;
-    }
-
-    nav {
-      position: sticky; top: 0; z-index: 100;
-      background: rgba(252,249,248,0.92);
-      backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
-      border-bottom: 1px solid var(--border);
-    }
-    .nav-inner {
-      display: flex; align-items: center; justify-content: space-between;
-      height: 64px; max-width: 840px; margin: 0 auto; padding: 0 24px;
-    }
-    .nav-logo {
-      font-family: 'Cinzel', serif; font-size: 18px; font-weight: 500;
-      color: var(--dark); text-decoration: none; letter-spacing: 2px;
-    }
-    .nav-logo span { color: var(--primary); }
-    .nav-back {
-      font-family: 'Cinzel', serif; font-size: 9px;
-      letter-spacing: 1.5px; color: var(--muted);
-      text-decoration: none; transition: color 0.2s;
-    }
-    .nav-back:hover { color: var(--primary); }
-
-    .page {
-      max-width: 840px; margin: 0 auto; padding: 72px 24px 96px;
-    }
-    .page-tag {
-      font-family: 'Cinzel', serif; font-size: 9px;
-      letter-spacing: 3px; color: var(--primary);
-      margin-bottom: 12px; display: block;
-    }
-    .page-title {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: clamp(32px, 5vw, 52px);
-      font-weight: 600; line-height: 1.15; margin-bottom: 12px;
-    }
-    .page-meta {
-      font-size: 12px; color: var(--muted);
-      font-family: 'Cinzel', serif; letter-spacing: 1px;
-      margin-bottom: 56px; padding-bottom: 32px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .doc h2 {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 24px; font-weight: 600;
-      margin-top: 48px; margin-bottom: 14px; color: var(--dark);
-    }
-    .doc h3 {
-      font-family: 'Cinzel', serif; font-size: 10px;
-      letter-spacing: 2px; color: var(--primary);
-      margin-top: 28px; margin-bottom: 10px;
-    }
-    .doc p {
-      font-size: 15px; color: var(--muted);
-      margin-bottom: 16px; font-weight: 300;
-    }
-    .doc ul {
-      list-style: none; margin-bottom: 16px;
-      display: flex; flex-direction: column; gap: 10px;
-    }
-    .doc ul li {
-      font-size: 15px; color: var(--muted);
-      font-weight: 300; padding-left: 20px; position: relative;
-    }
-    .doc ul li::before { content: '—'; position: absolute; left: 0; color: var(--primary); }
-    .doc a { color: var(--primary); }
-
-    .callout {
-      border: 1px solid var(--border);
-      border-left: 3px solid var(--primary);
-      background: rgba(125,84,79,0.04);
-      border-radius: 4px;
-      padding: 22px 26px;
-      margin: 28px 0;
-    }
-    .callout p:last-child { margin-bottom: 0; }
-
-    footer {
-      border-top: 1px solid var(--border);
-      padding: 40px 24px;
-      display: flex; flex-direction: column;
-      align-items: center; gap: 16px; text-align: center;
-    }
-    .footer-logo {
-      font-family: 'Cinzel', serif; font-size: 16px;
-      font-weight: 500; color: var(--dark); letter-spacing: 3px;
-    }
-    .footer-logo span { color: var(--primary); }
-    .footer-links {
-      display: flex; gap: 24px; flex-wrap: wrap; justify-content: center;
-    }
-    .footer-links a {
-      font-family: 'Cinzel', serif; font-size: 9px;
-      letter-spacing: 1.5px; color: var(--muted);
-      text-decoration: none; transition: color 0.2s;
-    }
-    .footer-links a:hover { color: var(--primary); }
-    .footer-copy { font-size: 11px; color: rgba(58,31,28,0.3); }
-  </style>
-</head>
-<body>
-
-  <nav>
-    <div class="nav-inner">
-      <a class="nav-logo" href="/" style="display:inline-flex;align-items:center;gap:8px;">
-        <img src="/logo.png" alt="Baraati logo" style="height:34px;width:34px;object-fit:contain;" />
-        <span style="color:inherit;">baraati</span>
-      </a>
-      <a class="nav-back" href="/">← BACK TO HOME</a>
-    </div>
-  </nav>
-
-  <div class="page">
-    <span class="page-tag">Legal</span>
-    <h1 class="page-title">Refund, Cancellation &amp; Shipping Policy</h1>
-    <p class="page-meta">Last updated: 30 October 2026 &nbsp;·&nbsp; Effective: 30 October 2026</p>
-
-    <div class="doc">
-
-      <p>
-        This policy explains how cancellations, refunds and delivery work for paid plans on Baraati, operated by <strong>Baraati LLP</strong> ("Baraati", "we", "us"). It forms part of our <a href="/terms">Terms of Use</a>. If anything here is unclear, please write to us before you pay — we would much rather answer a question than process a refund.
-      </p>
-
-      <h2>1. What you are paying for</h2>
-      <p>
-        Baraati plans are a <strong>one-time, prepaid purchase made per wedding</strong> — not a subscription. There is no auto-renewal and no recurring mandate on your card or UPI.
-      </p>
-      <ul>
-        <li><strong>Free</strong> — ₹0, up to 10 guests. Nothing is charged, so nothing is refundable.</li>
-        <li><strong>Standard</strong> — ₹11,000. Unlimited guests, plus a 25 GB Photo Drive for full-resolution photos.</li>
-        <li><strong>Premium</strong> — ₹21,000. Everything in Standard, plus a published post-wedding album website hosted for 3 years.</li>
-      </ul>
-      <p>
-        All prices are in Indian Rupees (INR) and are inclusive of applicable taxes unless stated otherwise at checkout. We sell and deliver within India only.
-      </p>
-
-      <h2>2. Cooling-off window — full refund within 3 days</h2>
-
-      <div class="callout">
-        <p>
-          <strong>You may cancel your plan and receive a full refund within 3 days (72 hours) of payment</strong>, provided that none of the following has happened yet:
-        </p>
-        <ul>
-          <li>your post-wedding <strong>album has been published</strong>;</li>
-          <li>the <strong>first day of your wedding</strong> has already begun.</li>
-        </ul>
-        <p>
-          If none of those apply, you get 100% of what you paid back — no questions, no deduction.
-        </p>
-      </div>
-
-      <h2>3. After the cooling-off window</h2>
-      <p>
-        Once either of the events above occurs, or once 3 days have passed, <strong>the purchase is non-refundable</strong>. This is because the value of the plan is delivered at that point and cannot be returned to us:
-      </p>
-      <ul>
-        <li>Guest capacity is unlocked immediately on payment — your invited guests can join, RSVP, and upload photos straight away.</li>
-        <li>A published album is a hosted website with its own public link that we commit to keeping live for 3 years; once published and shared with your guests, it cannot be un-delivered.</li>
-        <li>Your wedding is a fixed, dated event — capacity we reserved for it cannot be resold afterwards.</li>
-      </ul>
-      <p>
-        We do not offer partial or pro-rata refunds for features you chose not to use, for guests who did not join, or for a wedding that is postponed or cancelled after the cooling-off window. If your wedding is postponed, contact us — we will do our best to move your plan to the new dates at no extra cost, which is almost always the better outcome for you.
-      </p>
-
-      <h2>4. Album renewal</h2>
-      <p>
-        A Premium album is hosted for 3 years from the date it is published. After that it may be renewed for <strong>₹510 per year</strong>. Renewal is optional and is never charged automatically — if you do nothing, the album simply expires. Renewal payments are non-refundable once the renewed hosting period has begun.
-      </p>
-
-      <h2>5. Failed, duplicate or unrecognised payments</h2>
-      <p>
-        If money was debited but your plan did not activate, please do not pay again — write to us with the payment reference and we will resolve it. Genuine duplicate charges and failed transactions are refunded in full.
-      </p>
-      <ul>
-        <li>Payments that fail at the bank are typically auto-reversed by your bank within <strong>5–7 business days</strong> without us needing to do anything.</li>
-        <li>Duplicate or mis-charged payments confirmed by us are refunded in full within <strong>7 business days</strong> of confirmation.</li>
-      </ul>
-
-      <h2>6. How to request a refund</h2>
-      <p>
-        Email <a href="mailto:support@baraati.co.in">support@baraati.co.in</a> <strong>from the email address on your Baraati account</strong>, including:
-      </p>
-      <ul>
-        <li>the couple's names / your wedding name as it appears in the app;</li>
-        <li>the Razorpay payment ID or order ID from your payment confirmation email;</li>
-        <li>the reason for the request (optional, but it helps us improve).</li>
-      </ul>
-      <p>
-        We acknowledge every request within <strong>2 business days</strong> and confirm our decision within <strong>5 business days</strong>. Approved refunds are returned to the <strong>original payment method</strong> — we cannot refund to a different card, account or UPI ID.
-      </p>
-
-      <h2>7. Refund timelines</h2>
-      <p>
-        Once we approve and initiate a refund through our payment partner, the money typically reaches you within <strong>5–7 business days</strong>. The exact time depends on your bank or card issuer and is outside our control; UPI refunds are usually fastest. You will receive confirmation from Razorpay when the refund is initiated.
-      </p>
-
-      <h2>8. Delivery &amp; shipping</h2>
-
-      <h3>Digital features</h3>
-      <p>
-        Your plan is activated <strong>immediately</strong> on successful payment — usually within a minute, and always within 24 hours. There is nothing to ship and no delivery charge. If your plan has not activated within 24 hours, contact us and we will fix it or refund you in full.
-      </p>
-
-      <h3>Physical goods</h3>
-      <p>
-        Baraati plans are entirely digital. We do not sell or ship any physical products.
-      </p>
-
-      <h2>9. Contact us</h2>
-      <p>
-        For any question or grievance about payments, refunds or delivery:<br><br>
-        <strong>Baraati LLP</strong><br>
-        T5B-1001 Godrej Infinity, Keshav Nagar, Mundhwa, Pune – 411036, Maharashtra, India<br>
-        Email: <a href="mailto:support@baraati.co.in">support@baraati.co.in</a><br>
-        Website: <a href="https://baraati.co.in">baraati.co.in</a>
-      </p>
-      <p>
-        This policy is governed by the laws of India and subject to the exclusive jurisdiction of the courts at Pune, Maharashtra.
-      </p>
-
-    </div>
-  </div>
-
-  <footer>
-    <div class="footer-logo" style="display:inline-flex;align-items:center;gap:8px;">
-      <img src="/logo.png" alt="Baraati logo" style="height:38px;width:38px;object-fit:contain;" />
-      <span>Baraati</span>
-    </div>
-    <nav class="footer-links">
-      <a href="/">Home</a>
-      <a href="/privacy">Privacy Policy</a>
-      <a href="/terms">Terms of Use</a>
-      <a href="/refunds">Refunds</a>
-      <a href="/delete-account">Delete account</a>
-      <a href="mailto:support@baraati.co.in">Contact</a>
-    </nav>
-    <p class="footer-copy">© 2026 Baraati LLP · Keshav Nagar, Mundhwa, Pune 411036, Maharashtra · <a href="mailto:support@baraati.co.in" style="color:inherit">support@baraati.co.in</a>. All rights reserved.</p>
-  </footer>
-
-</body>
-</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Refund, Cancellation &amp; Shipping Policy — Baraati</title>
+<meta content="Refund, cancellation and delivery policy for Baraati wedding plans — including the 3-day cooling-off window and how plans are delivered." name="description"/>
+<link href="https://baraati.co.in/refunds" rel="canonical"/>
+<meta content="Refund, Cancellation &amp; Shipping Policy — Baraati" property="og:title"/>
+<meta content="Refund, cancellation and delivery policy for Baraati wedding plans." property="og:description"/>
+<meta content="https://baraati.co.in/og.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="https://baraati.co.in/refunds" property="og:url"/>
+<meta content="website" property="og:type"/>
+<meta content="Baraati" property="og:site_name"/>
+<meta content="en_IN" property="og:locale"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="https://baraati.co.in/og.png" name="twitter:image"/>
+<link href="logo.png" rel="icon" type="image/png"/>
+<link href="logo.png" rel="apple-touch-icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&amp;family=Bodoni+Moda:ital@1&amp;family=Josefin+Sans:wght@300;400;600&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet"/><link href="/base.css" rel="stylesheet"/><link href="/pages.css" rel="stylesheet"/><link href="/site.css" rel="stylesheet"/><link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet"/></head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<nav class="top">
+<div class="nav-row">
+<a aria-label="Baraati home" class="nav-logo" href="/">
+<img alt="" height="34" src="/logo.png" width="34"/>
+<span>Baraati</span>
+</a>
+<div class="nav-links">
+<a href="/features">Features</a>
+<a href="/pricing">Pricing</a>
+<a href="/security">Security</a>
+<a href="/faq">FAQ</a>
+<a href="/support">Support</a>
+<a href="https://planner.baraati.co.in" rel="noopener" target="_blank">Planner</a>
+</div>
+<div class="nav-cta">
+<a class="btn btn-line" data-magnetic="" href="https://calendly.com/baraati-co-in/baraati-demo" onclick="if(window.Calendly){Calendly.initPopupWidget({url:this.href});return false;}" rel="noopener" target="_blank">Book a demo</a>
+<a class="btn btn-gold" data-magnetic="" href="#get-the-app">Get the app</a>
+</div>
+<button aria-expanded="false" aria-label="Open menu" class="nav-toggle" onclick="var n=this.closest('nav.top');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o);this.setAttribute('aria-label',o?'Close menu':'Open menu');">
+<svg fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-width="1.6" viewbox="0 0 24 24" width="26"><path d="M4 8h16M4 16h16"></path></svg>
+</button>
+</div>
+<div class="nav-mobile">
+<a href="/features">Features</a>
+<a href="/pricing">Pricing</a>
+<a href="/security">Security</a>
+<a href="/faq">FAQ</a>
+<a href="/support">Support</a>
+<a href="https://planner.baraati.co.in" rel="noopener" target="_blank">Planner</a>
+<div class="nav-mobile-cta">
+<a class="btn btn-gold" href="#get-the-app">Get the app</a>
+<a class="btn btn-line" href="https://calendly.com/baraati-co-in/baraati-demo" onclick="if(window.Calendly){Calendly.initPopupWidget({url:this.href});return false;}" rel="noopener" target="_blank">Book a demo</a>
+</div>
+</div>
+</nav>
+<div id="main" tabindex="-1"></div>
+<header class="page-hero grad-band">
+  <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="wrap">
+    <div>
+      
+      <div class="chip" data-reveal><i aria-hidden="true"></i>Legal</div>
+      <h1 data-split>Refund, Cancellation & Shipping Policy</h1>
+
+      <p class="meta" data-reveal style="--d:.55s">Last updated: 30 October 2026 · Effective: 30 October 2026</p>
+    </div>
+    
+  </div>
+</header>
+<section class="sec"><div class="wrap doc-wrap"><nav class="toc" aria-label="Contents"><h4>On this page</h4><ol><li><a href="#1-what-you-are-paying-for">1. What you are paying for</a></li><li><a href="#2-cooling-off-window-full-refund-within-3-days">2. Cooling-off window — full refund within 3 days</a></li><li><a href="#3-after-the-cooling-off-window">3. After the cooling-off window</a></li><li><a href="#4-album-renewal">4. Album renewal</a></li><li><a href="#5-failed-duplicate-or-unrecognised-payments">5. Failed, duplicate or unrecognised payments</a></li><li><a href="#6-how-to-request-a-refund">6. How to request a refund</a></li><li><a href="#7-refund-timelines">7. Refund timelines</a></li><li><a href="#8-delivery-shipping">8. Delivery &amp; shipping</a></li><li><a href="#9-contact-us">9. Contact us</a></li></ol></nav><div class="prose"><p>
+        This policy explains how cancellations, refunds and delivery work for paid plans on Baraati, operated by <strong>Baraati LLP</strong> ("Baraati", "we", "us"). It forms part of our <a href="/terms">Terms of Use</a>. If anything here is unclear, please write to us before you pay — we would much rather answer a question than process a refund.
+      </p><h2 id="1-what-you-are-paying-for">1. What you are paying for</h2><p>
+        Baraati plans are a <strong>one-time, prepaid purchase made per wedding</strong> — not a subscription. There is no auto-renewal and no recurring mandate on your card or UPI.
+      </p><ul>
+<li><strong>Free</strong> — ₹0, up to 10 guests. Nothing is charged, so nothing is refundable.</li>
+<li><strong>Standard</strong> — ₹11,000. Unlimited guests, plus a 25 GB Photo Drive for full-resolution photos.</li>
+<li><strong>Premium</strong> — ₹21,000. Everything in Standard, plus a published post-wedding album website hosted for 3 years.</li>
+</ul><p>
+        All prices are in Indian Rupees (INR) and are inclusive of applicable taxes unless stated otherwise at checkout. We sell and deliver within India only.
+      </p><h2 id="2-cooling-off-window-full-refund-within-3-days">2. Cooling-off window — full refund within 3 days</h2><div class="callout">
+<p>
+<strong>You may cancel your plan and receive a full refund within 3 days (72 hours) of payment</strong>, provided that none of the following has happened yet:
+        </p>
+<ul>
+<li>your post-wedding <strong>album has been published</strong>;</li>
+<li>the <strong>first day of your wedding</strong> has already begun.</li>
+</ul>
+<p>
+          If none of those apply, you get 100% of what you paid back — no questions, no deduction.
+        </p>
+</div><h2 id="3-after-the-cooling-off-window">3. After the cooling-off window</h2><p>
+        Once either of the events above occurs, or once 3 days have passed, <strong>the purchase is non-refundable</strong>. This is because the value of the plan is delivered at that point and cannot be returned to us:
+      </p><ul>
+<li>Guest capacity is unlocked immediately on payment — your invited guests can join, RSVP, and upload photos straight away.</li>
+<li>A published album is a hosted website with its own public link that we commit to keeping live for 3 years; once published and shared with your guests, it cannot be un-delivered.</li>
+<li>Your wedding is a fixed, dated event — capacity we reserved for it cannot be resold afterwards.</li>
+</ul><p>
+        We do not offer partial or pro-rata refunds for features you chose not to use, for guests who did not join, or for a wedding that is postponed or cancelled after the cooling-off window. If your wedding is postponed, contact us — we will do our best to move your plan to the new dates at no extra cost, which is almost always the better outcome for you.
+      </p><h2 id="4-album-renewal">4. Album renewal</h2><p>
+        A Premium album is hosted for 3 years from the date it is published. After that it may be renewed for <strong>₹510 per year</strong>. Renewal is optional and is never charged automatically — if you do nothing, the album simply expires. Renewal payments are non-refundable once the renewed hosting period has begun.
+      </p><h2 id="5-failed-duplicate-or-unrecognised-payments">5. Failed, duplicate or unrecognised payments</h2><p>
+        If money was debited but your plan did not activate, please do not pay again — write to us with the payment reference and we will resolve it. Genuine duplicate charges and failed transactions are refunded in full.
+      </p><ul>
+<li>Payments that fail at the bank are typically auto-reversed by your bank within <strong>5–7 business days</strong> without us needing to do anything.</li>
+<li>Duplicate or mis-charged payments confirmed by us are refunded in full within <strong>7 business days</strong> of confirmation.</li>
+</ul><h2 id="6-how-to-request-a-refund">6. How to request a refund</h2><p>
+        Email <a href="mailto:support@baraati.co.in">support@baraati.co.in</a> <strong>from the email address on your Baraati account</strong>, including:
+      </p><ul>
+<li>the couple's names / your wedding name as it appears in the app;</li>
+<li>the Razorpay payment ID or order ID from your payment confirmation email;</li>
+<li>the reason for the request (optional, but it helps us improve).</li>
+</ul><p>
+        We acknowledge every request within <strong>2 business days</strong> and confirm our decision within <strong>5 business days</strong>. Approved refunds are returned to the <strong>original payment method</strong> — we cannot refund to a different card, account or UPI ID.
+      </p><h2 id="7-refund-timelines">7. Refund timelines</h2><p>
+        Once we approve and initiate a refund through our payment partner, the money typically reaches you within <strong>5–7 business days</strong>. The exact time depends on your bank or card issuer and is outside our control; UPI refunds are usually fastest. You will receive confirmation from Razorpay when the refund is initiated.
+      </p><h2 id="8-delivery-shipping">8. Delivery &amp; shipping</h2><h3>Digital features</h3><p>
+        Your plan is activated <strong>immediately</strong> on successful payment — usually within a minute, and always within 24 hours. There is nothing to ship and no delivery charge. If your plan has not activated within 24 hours, contact us and we will fix it or refund you in full.
+      </p><h3>Physical goods</h3><p>
+        Baraati plans are entirely digital. We do not sell or ship any physical products.
+      </p><h2 id="9-contact-us">9. Contact us</h2><p>
+        For any question or grievance about payments, refunds or delivery:<br/><br/>
+<strong>Baraati LLP</strong><br/>
+        T5B-1001 Godrej Infinity, Keshav Nagar, Mundhwa, Pune – 411036, Maharashtra, India<br/>
+        Email: <a href="mailto:support@baraati.co.in">support@baraati.co.in</a><br/>
+        Website: <a href="https://baraati.co.in">baraati.co.in</a>
+</p><p>
+        This policy is governed by the laws of India and subject to the exclusive jurisdiction of the courts at Pune, Maharashtra.
+      </p></div></div></section><section class="close-band grad-band" id="get-the-app">
+  <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="confetti" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="chip" data-reveal><i aria-hidden="true"></i>Now on the App Store &amp; Google Play</div>
+    <h2 data-split>Questions about <span class="it">your data?</span></h2>
+    <p data-reveal>Write to support@baraati.co.in or message us on WhatsApp. A person replies.</p>
+    <div class="row" data-reveal><a class="btn btn-gold store" data-magnetic="" href="https://apps.apple.com/app/id6779397081" rel="noopener" target="_blank">
+<svg aria-hidden="true" fill="currentColor" height="20" viewbox="0 0 24 24" width="20"><path d="M17.05 12.04c-.03-2.7 2.2-3.99 2.3-4.06-1.25-1.83-3.2-2.08-3.89-2.11-1.66-.17-3.24.98-4.08.98-.84 0-2.14-.96-3.52-.93-1.81.03-3.48 1.05-4.41 2.66-1.88 3.27-.48 8.1 1.35 10.75.89 1.29 1.96 2.74 3.36 2.69 1.34-.05 1.85-.87 3.47-.87s2.08.87 3.5.84c1.44-.03 2.36-1.32 3.24-2.62 1.02-1.5 1.44-2.95 1.46-3.03-.03-.01-2.8-1.08-2.83-4.27zM14.47 4.2c.74-.9 1.24-2.15 1.1-3.4-1.07.04-2.36.71-3.13 1.61-.68.79-1.28 2.06-1.12 3.28 1.19.09 2.41-.6 3.15-1.49z"></path></svg>
+<span><small>Download on the</small>App Store</span>
+</a><a class="btn btn-gold store" data-magnetic="" href="https://play.google.com/store/apps/details?id=com.baraati.app" rel="noopener" target="_blank">
+<svg aria-hidden="true" fill="currentColor" height="20" viewbox="0 0 24 24" width="18"><path d="M3.6 2.3c-.3.2-.5.6-.5 1.1v17.2c0 .5.2.9.5 1.1l9.3-9.7L3.6 2.3zm10.5 8.3l2.9-3-9.6-5.5c-.3-.2-.7-.2-.9 0l7.6 8.5zm0 2.8l-7.6 8.5c.2.2.6.2.9 0l9.6-5.5-2.9-3zm5.9-4.4l-2.4-1.4-3.2 3.3 3.2 3.3 2.4-1.4c.9-.5.9-1.9 0-2.4z"></path></svg>
+<span><small>Get it on</small>Google Play</span>
+</a></div>
+    <a class="link-arrow" href="/support">Visit support <span aria-hidden="true">→</span></a>
+  </div>
+</section>
+<footer>
+<div class="wrap">
+<div class="f-top">
+<div class="f-brand">
+<a class="nav-logo" href="/"><img alt="" height="34" src="/logo.png" width="34"/><span>Baraati</span></a>
+<p>One private app for every part of an Indian wedding. Memories included.</p>
+</div>
+<div>
+<h4>Product</h4>
+<ul><li><a href="/features">Features</a></li><li><a href="/pricing">Pricing</a></li><li><a href="/security">Security</a></li><li><a href="/faq">FAQ</a></li><li><a href="https://planner.baraati.co.in" rel="noopener" target="_blank">Planner</a></li><li><a href="/wedding-rsvp-tracker">Free RSVP tracker</a></li></ul>
+</div>
+<div class="f-guides">
+<h4>Guides</h4>
+<ul><li><a href="/wedding-app">Wedding app</a></li><li><a href="/indian-wedding-app">Indian wedding app</a></li><li><a href="/wedding-guest-app">Wedding guest app</a></li><li><a href="/wedding-planning-app">Wedding planning app</a></li><li><a href="/wedding-guest-management">Guest management</a></li><li><a href="/digital-wedding-invitation">Digital invitation</a></li><li><a href="/destination-wedding-guest-app">Destination weddings</a></li><li><a href="/vs-whatsapp-groups">vs WhatsApp groups</a></li><li><a href="/best-wedding-apps-india">Best wedding apps in India</a></li></ul>
+</div>
+<div>
+<h4>Company</h4>
+<ul><li><a href="/about">About Baraati</a></li><li><a href="/support">Support</a></li><li><a href="https://wa.me/917058117443" rel="noopener" target="_blank">WhatsApp us</a></li><li><a href="/privacy">Privacy Policy</a></li><li><a href="/terms">Terms of Use</a></li><li><a href="/refunds">Refunds &amp; Cancellation</a></li><li><a href="/delete-account">Delete account</a></li></ul>
+</div>
+<div>
+<h4>Follow</h4>
+<ul><li><a href="https://www.instagram.com/baraati.co.in/" rel="noopener" target="_blank">Instagram</a></li><li><a href="https://www.linkedin.com/company/baraati" rel="noopener" target="_blank">LinkedIn</a></li><li><a href="https://x.com/baraatii" rel="noopener" target="_blank">X (Twitter)</a></li></ul>
+</div>
+</div>
+<div class="f-bottom">
+<span>© 2026 Baraati LLP · Keshav Nagar, Mundhwa, Pune 411036, Maharashtra</span>
+<a href="mailto:support@baraati.co.in">support@baraati.co.in</a>
+</div>
+</div>
+</footer>
+<script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+<script src="/store-links.js" defer></script>
+<script src="/nav.js" defer></script>
+<script src="/home.js" defer></script>
+<script src="/cursor.js" defer></script>
+</body>
+</html>

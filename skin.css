@@ -1,0 +1,32 @@
+/* Dusk "skin" for pages whose layout and scripts stay as they are
+   (RSVP tracker, /start ad pages, checkout, upgrade). Loaded after each page's
+   own <style>: it only changes type, accents and buttons, never structure.
+   html[data-skin="full"] also restyles nav, buttons and footer; html[data-skin="lite"] (the
+   payment flow) only changes fonts. */
+
+html[data-skin="full"] body, html[data-skin="lite"] body { font-family: 'Josefin Sans', system-ui, sans-serif; }
+html[data-skin="full"] h1, html[data-skin="full"] h2, html[data-skin="full"] h3,
+html[data-skin="lite"] h1 { font-family: 'Abril Fatface', Georgia, serif !important; font-weight: 400 !important; letter-spacing: -0.01em !important; }
+html[data-skin="full"] .serif, html[data-skin="lite"] .serif {
+  font-family: 'Bodoni Moda', Georgia, serif !important; font-style: italic;
+  background: linear-gradient(90deg, #D24A1F, #C93A6E 50%, #5B47E8); -webkit-background-clip: text; background-clip: text; color: transparent !important; padding-right: .06em; }
+
+html[data-skin="full"] .eyebrow { font-family: 'Space Mono', ui-monospace, monospace !important; font-weight: 400 !important; letter-spacing: .28em !important; }
+html[data-skin="full"] .btn { font-family: 'Space Mono', ui-monospace, monospace !important; font-weight: 400 !important; font-size: 12.5px !important; letter-spacing: .16em; text-transform: uppercase; border-radius: 999px; }
+html[data-skin="full"] .btn-grad { background: linear-gradient(135deg, #FF8A3D 0%, #FF4D6D 100%) !important; color: #1F1226 !important; }
+html[data-skin="full"] .btn-primary { background: #1F1226 !important; color: #FBF7F1 !important; }
+
+html[data-skin="full"] nav.top { background: rgba(31,18,38,0.88) !important; border-bottom-color: rgba(255,255,255,0.12) !important; }
+html[data-skin="full"] nav.top, html[data-skin="full"] nav.top .nav-logo, html[data-skin="full"] nav.top .nav-toggle { color: #FBF7F1 !important; }
+html[data-skin="full"] nav.top .nav-logo { font-family: 'Abril Fatface', Georgia, serif !important; font-weight: 400 !important; }
+html[data-skin="full"] nav.top .nav-links a { font-family: 'Space Mono', monospace; font-size: 11.5px; letter-spacing: .2em; text-transform: uppercase; color: #C9BED0 !important; }
+html[data-skin="full"] nav.top .nav-links a:hover { color: #FBF7F1 !important; background: transparent !important; }
+html[data-skin="full"] .nav-mobile { background: #1F1226; }
+html[data-skin="full"] .nav-mobile > a { color: #FBF7F1 !important; }
+
+html[data-skin="full"] footer { background: #140B19 !important; color: #C9BED0 !important; position: relative; }
+html[data-skin="full"] footer::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 2px; background: linear-gradient(135deg, #E0552B, #D6337E 52%, #5B47E8); }
+html[data-skin="full"] footer a { color: #C9BED0 !important; }
+html[data-skin="full"] footer a:hover { color: #FBF7F1 !important; }
+html[data-skin="full"] footer .footer-col-title, html[data-skin="full"] footer h4 { color: #FF9A5A !important; font-family: 'Space Mono', monospace; letter-spacing: .24em; text-transform: uppercase; font-size: 11px; font-weight: 400; }
+html[data-skin="full"] ::selection, html[data-skin="lite"] ::selection { background: #FF4D6D; color: #fff; }

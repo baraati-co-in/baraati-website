@@ -1,209 +1,147 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Support — Baraati</title>
-  <meta name="description" content="Get help with the Baraati wedding app: contact support, report content, manage your account." />
-  <link rel="canonical" href="https://baraati.co.in/support" />
-  <meta property="og:title" content="Support — Baraati" />
-  <meta property="og:description" content="Get help with the Baraati wedding app: contact support, report content, manage your account." />
-  <meta property="og:image" content="https://baraati.co.in/og.png" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta property="og:url" content="https://baraati.co.in/support" />
-  <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Baraati" />
-  <meta property="og:locale" content="en_IN" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:image" content="https://baraati.co.in/og.png" />
-  <link rel="icon" type="image/png" href="logo.png" />
-  <link rel="apple-touch-icon" href="logo.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,700&family=Cinzel:wght@400;500&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
-
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    :root {
-      --primary: #7d544f;
-      --dark:    #3a1f1c;
-      --bg:      #fcf9f8;
-      --muted:   rgba(58,31,28,0.55);
-      --border:  rgba(125,84,79,0.12);
-    }
-
-    body {
-      font-family: 'Lato', sans-serif;
-      background: var(--bg); color: var(--dark); line-height: 1.8;
-    }
-
-    nav {
-      position: sticky; top: 0; z-index: 100;
-      background: rgba(252,249,248,0.92);
-      backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
-      border-bottom: 1px solid var(--border);
-    }
-    .nav-inner {
-      display: flex; align-items: center; justify-content: space-between;
-      height: 64px; max-width: 840px; margin: 0 auto; padding: 0 24px;
-    }
-    .nav-logo {
-      font-family: 'Cinzel', serif; font-size: 18px; font-weight: 500;
-      color: var(--dark); text-decoration: none; letter-spacing: 2px;
-    }
-    .nav-logo span { color: var(--primary); }
-    .nav-back {
-      font-family: 'Cinzel', serif; font-size: 9px;
-      letter-spacing: 1.5px; color: var(--muted);
-      text-decoration: none; transition: color 0.2s;
-    }
-    .nav-back:hover { color: var(--primary); }
-
-    .page {
-      max-width: 840px; margin: 0 auto; padding: 72px 24px 96px;
-    }
-    .page-tag {
-      font-family: 'Cinzel', serif; font-size: 9px;
-      letter-spacing: 3px; color: var(--primary);
-      margin-bottom: 12px; display: block;
-    }
-    .page-title {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: clamp(32px, 5vw, 52px);
-      font-weight: 600; line-height: 1.15; margin-bottom: 12px;
-    }
-    .page-meta {
-      font-size: 12px; color: var(--muted);
-      font-family: 'Cinzel', serif; letter-spacing: 1px;
-      margin-bottom: 56px; padding-bottom: 32px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .doc h2 {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 24px; font-weight: 600;
-      margin-top: 48px; margin-bottom: 14px; color: var(--dark);
-    }
-    .doc h3 {
-      font-family: 'Cinzel', serif; font-size: 10px;
-      letter-spacing: 2px; color: var(--primary);
-      margin-top: 28px; margin-bottom: 10px;
-    }
-    .doc p {
-      font-size: 15px; color: var(--muted);
-      margin-bottom: 16px; font-weight: 300;
-    }
-    .doc ul {
-      list-style: none; margin-bottom: 16px;
-      display: flex; flex-direction: column; gap: 10px;
-    }
-    .doc ul li {
-      font-size: 15px; color: var(--muted);
-      font-weight: 300; padding-left: 20px; position: relative;
-    }
-    .doc ul li::before { content: '—'; position: absolute; left: 0; color: var(--primary); }
-    .doc a { color: var(--primary); }
-
-    footer {
-      border-top: 1px solid var(--border);
-      padding: 40px 24px;
-      display: flex; flex-direction: column;
-      align-items: center; gap: 16px; text-align: center;
-    }
-    .footer-logo {
-      font-family: 'Cinzel', serif; font-size: 16px;
-      font-weight: 500; color: var(--dark); letter-spacing: 3px;
-    }
-    .footer-logo span { color: var(--primary); }
-    .footer-links {
-      display: flex; gap: 24px; flex-wrap: wrap; justify-content: center;
-    }
-    .footer-links a {
-      font-family: 'Cinzel', serif; font-size: 9px;
-      letter-spacing: 1.5px; color: var(--muted);
-      text-decoration: none; transition: color 0.2s;
-    }
-    .footer-links a:hover { color: var(--primary); }
-    .footer-copy { font-size: 11px; color: rgba(58,31,28,0.3); }
-  </style>
-</head>
-<body>
-
-  <nav>
-    <div class="nav-inner">
-      <a class="nav-logo" href="/" style="display:inline-flex;align-items:center;gap:8px;">
-        <img src="/logo.png" alt="Baraati logo" style="height:34px;width:34px;object-fit:contain;" />
-        <span style="color:inherit;">baraati</span>
-      </a>
-      <a class="nav-back" href="/">← BACK TO HOME</a>
-    </div>
-  </nav>
-
-  <div class="page">
-    <span class="page-tag">Help Centre</span>
-    <h1 class="page-title">Support</h1>
-    <p class="page-meta">We're here to help · Typical reply within 24 hours</p>
-
-    <div class="doc">
-      <h2>Contact us</h2>
-      <p>
-        Questions, feedback, or trouble with the app? Email us and a real person will get back to you, usually within one business day.
-      </p>
-      <ul>
-        <li>Email: <a href="mailto:support@baraati.co.in">support@baraati.co.in</a></li>
-      </ul>
-
-      <h2>Report content or a user</h2>
-      <p>
-        Baraati has zero tolerance for objectionable content or abusive behaviour. In the app, tap the "•••" menu on any feed post, I‑Spy capture, or profile to:
-      </p>
-      <ul>
-        <li><strong>Report</strong> it. The content is hidden from you immediately and the wedding's hosts are notified. We review reports and remove violating content within 24 hours.</li>
-        <li><strong>Block</strong> the person and you'll no longer see anything they post. Manage blocked accounts under <em>Profile → Blocked Accounts</em>.</li>
-      </ul>
-      <p>
-        You can also report content or safety concerns directly to <a href="mailto:support@baraati.co.in">support@baraati.co.in</a> and we'll act on it promptly.
-      </p>
-
-      <h2>Manage your account</h2>
-      <ul>
-        <li><strong>Delete your account</strong>: in the app under <em>Profile → Delete Account</em>, or see our <a href="/delete-account">account deletion page</a>.</li>
-        <li><strong>Government ID documents</strong>: uploads are optional, encrypted, shared only with your wedding's hosts, and auto‑deleted 3 days after the wedding. You can delete yours anytime in the app.</li>
-        <li><strong>Notifications</strong>: control push notifications from your device settings.</li>
-      </ul>
-
-      <h2>Privacy &amp; terms</h2>
-      <p>
-        Read our <a href="/privacy">Privacy Policy</a> and <a href="/terms">Terms of Use</a> for how your data is handled and the rules for using Baraati.
-      </p>
-
-      <h2>Common questions</h2>
-      <h3>How do I join a wedding?</h3>
-      <p>Open the invite link your host shared, or enter the invite code on the Join screen after signing in.</p>
-      <h3>I'm not receiving my one‑time code</h3>
-      <p>Check spam/filters for email codes, confirm your number for SMS, wait for the 60‑second cooldown, then request another. If it persists, email us.</p>
-      <h3>How do I leave a wedding or remove a guest?</h3>
-      <p>Guests can leave from their profile; hosts can remove guests from the Guests tab.</p>
-    </div>
-  </div>
-
-  <footer>
-    <div class="footer-logo" style="display:inline-flex;align-items:center;gap:8px;">
-      <img src="/logo.png" alt="Baraati logo" style="height:38px;width:38px;object-fit:contain;" />
-      <span>Baraati</span>
-    </div>
-    <nav class="footer-links">
-      <a href="/">Home</a>
-      <a href="/privacy">Privacy Policy</a>
-      <a href="/terms">Terms of Use</a>
-      <a href="/refunds">Refunds &amp; Cancellation</a>
-      <a href="/delete-account">Delete account</a>
-      <a href="mailto:support@baraati.co.in">Contact</a>
-    </nav>
-    <p class="footer-copy">© 2026 Baraati LLP · Keshav Nagar, Mundhwa, Pune 411036, Maharashtra · <a href="mailto:support@baraati.co.in" style="color:inherit">support@baraati.co.in</a>. All rights reserved.</p>
-  </footer>
-
-</body>
-</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Support — Baraati</title>
+<meta content="Get help with the Baraati wedding app: contact support, report content, manage your account." name="description"/>
+<link href="https://baraati.co.in/support" rel="canonical"/>
+<meta content="Support — Baraati" property="og:title"/>
+<meta content="Get help with the Baraati wedding app: contact support, report content, manage your account." property="og:description"/>
+<meta content="https://baraati.co.in/og.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="https://baraati.co.in/support" property="og:url"/>
+<meta content="website" property="og:type"/>
+<meta content="Baraati" property="og:site_name"/>
+<meta content="en_IN" property="og:locale"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="https://baraati.co.in/og.png" name="twitter:image"/>
+<link href="logo.png" rel="icon" type="image/png"/>
+<link href="logo.png" rel="apple-touch-icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&amp;family=Bodoni+Moda:ital@1&amp;family=Josefin+Sans:wght@300;400;600&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet"/><link href="/base.css" rel="stylesheet"/><link href="/pages.css" rel="stylesheet"/><link href="/site.css" rel="stylesheet"/><link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet"/></head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<nav class="top">
+<div class="nav-row">
+<a aria-label="Baraati home" class="nav-logo" href="/">
+<img alt="" height="34" src="/logo.png" width="34"/>
+<span>Baraati</span>
+</a>
+<div class="nav-links">
+<a href="/features">Features</a>
+<a href="/pricing">Pricing</a>
+<a href="/security">Security</a>
+<a href="/faq">FAQ</a>
+<a href="/support">Support</a>
+<a href="https://planner.baraati.co.in" rel="noopener" target="_blank">Planner</a>
+</div>
+<div class="nav-cta">
+<a class="btn btn-line" data-magnetic="" href="https://calendly.com/baraati-co-in/baraati-demo" onclick="if(window.Calendly){Calendly.initPopupWidget({url:this.href});return false;}" rel="noopener" target="_blank">Book a demo</a>
+<a class="btn btn-gold" data-magnetic="" href="#get-the-app">Get the app</a>
+</div>
+<button aria-expanded="false" aria-label="Open menu" class="nav-toggle" onclick="var n=this.closest('nav.top');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o);this.setAttribute('aria-label',o?'Close menu':'Open menu');">
+<svg fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-width="1.6" viewbox="0 0 24 24" width="26"><path d="M4 8h16M4 16h16"></path></svg>
+</button>
+</div>
+<div class="nav-mobile">
+<a href="/features">Features</a>
+<a href="/pricing">Pricing</a>
+<a href="/security">Security</a>
+<a href="/faq">FAQ</a>
+<a href="/support">Support</a>
+<a href="https://planner.baraati.co.in" rel="noopener" target="_blank">Planner</a>
+<div class="nav-mobile-cta">
+<a class="btn btn-gold" href="#get-the-app">Get the app</a>
+<a class="btn btn-line" href="https://calendly.com/baraati-co-in/baraati-demo" onclick="if(window.Calendly){Calendly.initPopupWidget({url:this.href});return false;}" rel="noopener" target="_blank">Book a demo</a>
+</div>
+</div>
+</nav>
+<div id="main" tabindex="-1"></div>
+<header class="page-hero grad-band">
+  <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="wrap">
+    <div>
+      
+      <div class="chip" data-reveal><i aria-hidden="true"></i>Help Centre</div>
+      <h1 data-split>Support</h1>
+
+      <p class="meta" data-reveal style="--d:.55s">We're here to help · Typical reply within 24 hours</p>
+    </div>
+    
+  </div>
+</header>
+<section class="sec"><div class="wrap doc-wrap"><nav class="toc" aria-label="Contents"><h4>On this page</h4><ol><li><a href="#contact-us">Contact us</a></li><li><a href="#report-content-or-a-user">Report content or a user</a></li><li><a href="#manage-your-account">Manage your account</a></li><li><a href="#privacy-terms">Privacy &amp; terms</a></li><li><a href="#common-questions">Common questions</a></li></ol></nav><div class="prose"><h2 id="contact-us">Contact us</h2><p>
+        Questions, feedback, or trouble with the app? Email us and a real person will get back to you, usually within one business day.
+      </p><ul>
+<li>Email: <a href="mailto:support@baraati.co.in">support@baraati.co.in</a></li>
+</ul><h2 id="report-content-or-a-user">Report content or a user</h2><p>
+        Baraati has zero tolerance for objectionable content or abusive behaviour. In the app, tap the "•••" menu on any feed post, I‑Spy capture, or profile to:
+      </p><ul>
+<li><strong>Report</strong> it. The content is hidden from you immediately and the wedding's hosts are notified. We review reports and remove violating content within 24 hours.</li>
+<li><strong>Block</strong> the person and you'll no longer see anything they post. Manage blocked accounts under <em>Profile → Blocked Accounts</em>.</li>
+</ul><p>
+        You can also report content or safety concerns directly to <a href="mailto:support@baraati.co.in">support@baraati.co.in</a> and we'll act on it promptly.
+      </p><h2 id="manage-your-account">Manage your account</h2><ul>
+<li><strong>Delete your account</strong>: in the app under <em>Profile → Delete Account</em>, or see our <a href="/delete-account">account deletion page</a>.</li>
+<li><strong>Government ID documents</strong>: uploads are optional, encrypted, shared only with your wedding's hosts, and auto‑deleted 3 days after the wedding. You can delete yours anytime in the app.</li>
+<li><strong>Notifications</strong>: control push notifications from your device settings.</li>
+</ul><h2 id="privacy-terms">Privacy &amp; terms</h2><p>
+        Read our <a href="/privacy">Privacy Policy</a> and <a href="/terms">Terms of Use</a> for how your data is handled and the rules for using Baraati.
+      </p><h2 id="common-questions">Common questions</h2><h3>How do I join a wedding?</h3><p>Open the invite link your host shared, or enter the invite code on the Join screen after signing in.</p><h3>I'm not receiving my one‑time code</h3><p>Check spam/filters for email codes, confirm your number for SMS, wait for the 60‑second cooldown, then request another. If it persists, email us.</p><h3>How do I leave a wedding or remove a guest?</h3><p>Guests can leave from their profile; hosts can remove guests from the Guests tab.</p></div></div></section><section class="close-band grad-band" id="get-the-app">
+  <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="confetti" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="chip" data-reveal><i aria-hidden="true"></i>Now on the App Store &amp; Google Play</div>
+    <h2 data-split>Questions about <span class="it">your data?</span></h2>
+    <p data-reveal>Write to support@baraati.co.in or message us on WhatsApp. A person replies.</p>
+    <div class="row" data-reveal><a class="btn btn-gold store" data-magnetic="" href="https://apps.apple.com/app/id6779397081" rel="noopener" target="_blank">
+<svg aria-hidden="true" fill="currentColor" height="20" viewbox="0 0 24 24" width="20"><path d="M17.05 12.04c-.03-2.7 2.2-3.99 2.3-4.06-1.25-1.83-3.2-2.08-3.89-2.11-1.66-.17-3.24.98-4.08.98-.84 0-2.14-.96-3.52-.93-1.81.03-3.48 1.05-4.41 2.66-1.88 3.27-.48 8.1 1.35 10.75.89 1.29 1.96 2.74 3.36 2.69 1.34-.05 1.85-.87 3.47-.87s2.08.87 3.5.84c1.44-.03 2.36-1.32 3.24-2.62 1.02-1.5 1.44-2.95 1.46-3.03-.03-.01-2.8-1.08-2.83-4.27zM14.47 4.2c.74-.9 1.24-2.15 1.1-3.4-1.07.04-2.36.71-3.13 1.61-.68.79-1.28 2.06-1.12 3.28 1.19.09 2.41-.6 3.15-1.49z"></path></svg>
+<span><small>Download on the</small>App Store</span>
+</a><a class="btn btn-gold store" data-magnetic="" href="https://play.google.com/store/apps/details?id=com.baraati.app" rel="noopener" target="_blank">
+<svg aria-hidden="true" fill="currentColor" height="20" viewbox="0 0 24 24" width="18"><path d="M3.6 2.3c-.3.2-.5.6-.5 1.1v17.2c0 .5.2.9.5 1.1l9.3-9.7L3.6 2.3zm10.5 8.3l2.9-3-9.6-5.5c-.3-.2-.7-.2-.9 0l7.6 8.5zm0 2.8l-7.6 8.5c.2.2.6.2.9 0l9.6-5.5-2.9-3zm5.9-4.4l-2.4-1.4-3.2 3.3 3.2 3.3 2.4-1.4c.9-.5.9-1.9 0-2.4z"></path></svg>
+<span><small>Get it on</small>Google Play</span>
+</a></div>
+    <a class="link-arrow" href="/support">Visit support <span aria-hidden="true">→</span></a>
+  </div>
+</section>
+<footer>
+<div class="wrap">
+<div class="f-top">
+<div class="f-brand">
+<a class="nav-logo" href="/"><img alt="" height="34" src="/logo.png" width="34"/><span>Baraati</span></a>
+<p>One private app for every part of an Indian wedding. Memories included.</p>
+</div>
+<div>
+<h4>Product</h4>
+<ul><li><a href="/features">Features</a></li><li><a href="/pricing">Pricing</a></li><li><a href="/security">Security</a></li><li><a href="/faq">FAQ</a></li><li><a href="https://planner.baraati.co.in" rel="noopener" target="_blank">Planner</a></li><li><a href="/wedding-rsvp-tracker">Free RSVP tracker</a></li></ul>
+</div>
+<div class="f-guides">
+<h4>Guides</h4>
+<ul><li><a href="/wedding-app">Wedding app</a></li><li><a href="/indian-wedding-app">Indian wedding app</a></li><li><a href="/wedding-guest-app">Wedding guest app</a></li><li><a href="/wedding-planning-app">Wedding planning app</a></li><li><a href="/wedding-guest-management">Guest management</a></li><li><a href="/digital-wedding-invitation">Digital invitation</a></li><li><a href="/destination-wedding-guest-app">Destination weddings</a></li><li><a href="/vs-whatsapp-groups">vs WhatsApp groups</a></li><li><a href="/best-wedding-apps-india">Best wedding apps in India</a></li></ul>
+</div>
+<div>
+<h4>Company</h4>
+<ul><li><a href="/about">About Baraati</a></li><li><a href="/support">Support</a></li><li><a href="https://wa.me/917058117443" rel="noopener" target="_blank">WhatsApp us</a></li><li><a href="/privacy">Privacy Policy</a></li><li><a href="/terms">Terms of Use</a></li><li><a href="/refunds">Refunds &amp; Cancellation</a></li><li><a href="/delete-account">Delete account</a></li></ul>
+</div>
+<div>
+<h4>Follow</h4>
+<ul><li><a href="https://www.instagram.com/baraati.co.in/" rel="noopener" target="_blank">Instagram</a></li><li><a href="https://www.linkedin.com/company/baraati" rel="noopener" target="_blank">LinkedIn</a></li><li><a href="https://x.com/baraatii" rel="noopener" target="_blank">X (Twitter)</a></li></ul>
+</div>
+</div>
+<div class="f-bottom">
+<span>© 2026 Baraati LLP · Keshav Nagar, Mundhwa, Pune 411036, Maharashtra</span>
+<a href="mailto:support@baraati.co.in">support@baraati.co.in</a>
+</div>
+</div>
+</footer>
+<script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+<script src="/store-links.js" defer></script>
+<script src="/nav.js" defer></script>
+<script src="/home.js" defer></script>
+<script src="/cursor.js" defer></script>
+</body>
+</html>
