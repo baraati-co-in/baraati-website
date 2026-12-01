@@ -122,6 +122,22 @@
       conf.appendChild(b);
     }
   });
+  /* ── Numbers count up once, when they scroll into view ───────────── */
+  var cio = new IntersectionObserver(function (es) {
+    es.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      cio.unobserve(e.target);
+      var el = e.target, to = +el.getAttribute('data-stat'), t0 = null, dur = 1600;
+      (function step(t) {
+        if (t0 === null) t0 = t;
+        var p = Math.min(1, (t - t0) / dur), ease = 1 - Math.pow(1 - p, 3);
+        el.textContent = Math.round(to * ease);
+        if (p < 1) raf(step);
+      })(performance.now());
+    });
+  }, { threshold: 0.6 });
+  [].forEach.call(document.querySelectorAll('[data-stat]'), function (el) { el.textContent = '0'; cio.observe(el); });
+
   /* ── One rAF loop for everything continuous ───────────────────────── */
   function frame() {
     paintHero();

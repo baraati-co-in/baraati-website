@@ -46,6 +46,23 @@
 .statement .facts { display: flex; flex-wrap: wrap; gap: 12px 34px; margin-top: 56px; font: 400 12px/1.5 var(--mono); letter-spacing: .2em; text-transform: uppercase; color: var(--muted); }
 .statement .facts span::before { content: "✦"; color: var(--gold-ink); margin-right: 12px; }
 
+/* Numbers band */
+.numbers { position: relative; overflow: hidden; padding: 130px 0 120px; }
+.numbers .wrap { position: relative; }
+.num-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; margin: 44px 0 0; }
+.num { border-top: 1px solid rgba(var(--ivory-rgb), .16); padding-top: 26px; }
+.num dt { font: 400 12px/1.4 var(--mono); letter-spacing: .24em; text-transform: uppercase; color: var(--muted-d); }
+.num dd.n { margin: 14px 0 10px; font: 400 clamp(64px, 8.4vw, 128px)/1 var(--display); letter-spacing: -0.02em; font-variant-numeric: tabular-nums;
+  background-image: var(--grad-text-dark); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.num dd.n i { font-style: normal; font-family: var(--accent); font-style: italic; margin-left: .04em; }
+.num dd.cap { font-size: 16px; color: var(--muted-d); margin: 0; }
+.num-note { margin-top: 48px; font: 400 11px/1.5 var(--mono); letter-spacing: .2em; text-transform: uppercase; color: var(--muted-d); opacity: .75; }
+@media (max-width: 760px) {
+  .numbers { padding: 90px 0 84px; }
+  .num-grid { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .num dd.n { font-size: clamp(64px, 20vw, 96px); }
+}
+
 /* ── Demo tour: luxe overrides on top of demo.css ── */
 .demo-section { background: var(--ivory-2); padding: 140px 0 130px; }
 .demo-head h2 { font-size: clamp(42px, 6.2vw, 88px); }
