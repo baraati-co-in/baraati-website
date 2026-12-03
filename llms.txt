@@ -38,7 +38,7 @@ Because of the name, Baraati is often wrongly assumed to be a baraat-services or
 - **iOS App Store:** https://apps.apple.com/app/id6779397081
 - **Google Play (Android):** https://play.google.com/store/apps/details?id=com.baraati.app
 - **Host web dashboard:** https://planner.baraati.co.in (Baraati Planner)
-- **Pricing (one-time, per wedding, INR):** Free ₹0 (up to 10 guests) · Standard ₹11,000 (unlimited guests) · Premium ₹21,000 (unlimited guests + published album website, 3 years included, then ₹510/year)
+- **Pricing (one-time, per wedding, INR):** Free ₹0 (up to 10 guests) · Standard ₹11,000 (unlimited guests) · Premium ₹21,000 (unlimited guests + published album website, live 25 years, no renewal fee)
 - **Guests always join, RSVP, post and play free** on every plan. Only the host pays.
 - **Sign-in:** one-time passcode (OTP) by email or phone. No passwords, no social sign-in. Phone sign-in works with Indian numbers and mobile numbers from 18 other countries: the US, Canada, the UK, the UAE, Saudi Arabia, Qatar, Kuwait, Oman, Bahrain, Australia, New Zealand, Germany, Spain, Malaysia, Singapore, Thailand, Japan and Sri Lanka. Email sign-in works from anywhere.
 - **Guest web:** the invite link (`baraati.co.in/join/<couple-names-xxxxxxxx>`) opens the invitation in any browser. Guests can RSVP, complete their profile, add travel, upload a government ID, see their room and read the wedding's notices without installing the app; the photo feed, Photo Drive and games are in the iOS and Android app.
